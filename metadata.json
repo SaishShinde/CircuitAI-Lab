@@ -1,0 +1,5 @@
+{
+  "name": "AI Tinkercad Circuit Simulator",
+  "description": "A web-based circuit simulation environment similar to Tinkercad Circuits, with AI-powered circuit generation using Google Gemini, real-time simulation, and interactive visual feedback.",
+  "requestFramePermissions": []
+}
