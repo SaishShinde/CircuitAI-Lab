@@ -6,6 +6,14 @@ CircuitAI Lab is an interactive, web-based circuit simulation environment inspir
 
 ---
 
+## 🎥 Demo Video
+
+Watch a quick walkthrough of CircuitAI Lab's features in action:
+
+[<img src="https://img.youtube.com/vi/tflto06ROac/maxresdefault.jpg" width="100%">](https://www.youtube.com/watch?v=tflto06ROac "CircuitAI Lab Demo")
+
+---
+
 ## ✨ Key Features
 
 *   **🤖 AI-Powered Circuit Generation**: Describe a circuit in plain English (e.g., "a blinking LED on pin 13" or "a traffic light system"), and watch the AI build it for you.
